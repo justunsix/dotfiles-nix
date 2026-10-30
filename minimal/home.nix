@@ -56,6 +56,9 @@
     ### Faster, security permissions JS runtime
     deno
 
+    # Media
+    mpv
+
     # Shell
     nushell
     atuin
@@ -106,6 +109,9 @@
   fonts.fontconfig = {
     enable = true;
   };
+
+  # Default behaviour in 2026-10
+  programs.nushell.loadSessionVariables = true;
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
   # plain files is through 'home.file'.
