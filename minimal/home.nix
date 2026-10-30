@@ -85,7 +85,21 @@
     # (pkgs.writeShellScriptBin "my-hello" ''
     #   echo "Hello, ${config.home.username}!"
     # '')
+
+    # Graphical Programs
+    # Requirces targets.genericLinux settings in section after packages
+    freetube
+
   ];
+
+  # Settings that make Home Manager work better on GNU/Linux distributions other than NixOS
+  targets.genericLinux.enable = true;
+
+  # GPU use on non NixOS Linux systems, like for graphical programs
+  # Set using two options:
+  # 1. home-manager https://nix-community.github.io/home-manager/usage/gpu-non-nixos.html
+  # 2. NixGL https://github.com/nix-community/nixGL
+  targets.genericLinux.gpu.enable = true;
 
   # Allow fontconfig to discover fonts and configurations installed through home.packages and nix-env
   # per https://github.com/nix-community/home-manager/issues/605
