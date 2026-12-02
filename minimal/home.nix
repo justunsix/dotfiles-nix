@@ -26,6 +26,7 @@
     p7zip
     topgrade
     television
+    bat
 
     # DevOps
     helix
