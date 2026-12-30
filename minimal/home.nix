@@ -173,6 +173,9 @@
   # Let home-manager manage shells
   programs.bash = {
     enable = true;
+    initExtra = ''
+      nu
+    '';
   };
 
   # Let home-manager manage shells
